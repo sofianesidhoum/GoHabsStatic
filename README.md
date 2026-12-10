@@ -1,6 +1,4 @@
-# TP1 – Site web des Canadiens de Montréal
-
-Travail pratique 1 du cours **INF3190 – Introduction à la programmation web** (automne 2025).
+# Site web des Canadiens de Montréal
 
 Site web statique de fans promouvant les Canadiens de Montréal : présentation de l'équipe, joueurs en vedette, calendrier, commanditaires et formulaire d'inscription à un fan club.
 
