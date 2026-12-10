@@ -28,4 +28,4 @@ Aucune installation n'est nécessaire. Tous les liens internes sont relatifs : l
 
 ## Auteur
 
-- Nom et code permanent à compléter
+- Sidhoum Sofiane
