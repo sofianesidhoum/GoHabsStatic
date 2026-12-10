@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devenir membre – Canadiens de Montréal</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="page_membre">
+    <header class="entete">
+      <nav class="barre_nav" aria-label="Navigation principale">
+        <a class="logo_lien" href="index.html">
+          <img src="img/content/Montreal_Canadiens.svg" alt="Canadiens de Montréal : retour à l'accueil">
+        </a>
+        <p class="go_habs_go">Go Habs Go</p>
+        <ul>
+              <li><a href="index.html">Accueil</a></li>
+              <li><a href="equipe.html">Équipe</a></li>
+              <li><a href="calendrier.html">Calendrier</a></li>
+              <li><a href="commanditaires.html">Commanditaires</a></li>
+              <li><a href="membre.html" aria-current="page">Devenir membre</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div class="section_formulaire">
+        <form class="formulaire" action="#" method="post">
+          <h1>Devenir membre du fan club</h1>
+          <fieldset>
+            <legend>Vos informations</legend>
+            <p>Inscrivez-vous pour devenir membre des fans des Canadiens de Montréal. Tous les champs sont obligatoires.</p>
+
+            <label for="prenom">Prénom</label>
+            <input type="text" name="prenom" id="prenom" placeholder="ex: Sofiane" autocomplete="given-name" required>
+
+            <label for="nom">Nom</label>
+            <input type="text" name="nom" id="nom" placeholder="ex: Tremblay" autocomplete="family-name" required>
+
+            <label for="num_tel">Numéro de téléphone</label>
+            <input type="tel" name="num_tel" id="num_tel" placeholder="ex: (514) 555-1234" autocomplete="tel" required>
+
+            <label for="courriel">Adresse courriel</label>
+            <input type="email" name="courriel" id="courriel" placeholder="ex: nick@suzuki.ca" autocomplete="email" required>
+
+            <label for="joueur_pref">Votre joueur préféré</label>
+            <input type="text" name="joueur_pref" id="joueur_pref" list="liste_joueurs" placeholder="ex: Nick Suzuki" required>
+            <datalist id="liste_joueurs">
+              <option value="Nick Suzuki">
+              <option value="Cole Caufield">
+              <option value="Juraj Slafkovský">
+              <option value="Lane Hutson">
+              <option value="Samuel Montembeault">
+            </datalist>
+
+            <button type="submit" class="bouton">Valider mon inscription</button>
+          </fieldset>
+        </form>
+      </div>
+    </main>
+
+    <footer class="pied">
+      <nav aria-label="Navigation de bas de page">
+        <ul class="nav_pied">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="equipe.html">Équipe</a></li>
+          <li><a href="calendrier.html">Calendrier</a></li>
+          <li><a href="commanditaires.html">Commanditaires</a></li>
+          <li><a href="membre.html">Devenir membre</a></li>
+        </ul>
+      </nav>
+
+      <div class="suivez_nous">
+        <h2>Suivez-nous</h2>
+        <a href="https://www.facebook.com/canadiensmtl" target="_blank" rel="noopener noreferrer"><img class="logo_facebook" src="img/reseaux_sociaux/logo_facebook.svg" alt="Facebook des Canadiens (nouvel onglet)"></a>
+        <a href="https://www.instagram.com/canadiensmtl/" target="_blank" rel="noopener noreferrer"><img class="logo_instagram" src="img/reseaux_sociaux/logo_instagram.webp" alt="Instagram des Canadiens (nouvel onglet)"></a>
+      </div>
+
+      <div class="pied_marque">
+        <img class="logo_canadiens" src="img/content/Montreal_Canadiens.svg" alt="">
+        <p>© 2025 – Site de fans réalisé dans le cadre du cours INF3190.</p>
+      </div>
+    </footer>
+  </body>
+</html>
